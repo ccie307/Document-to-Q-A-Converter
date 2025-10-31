@@ -1,0 +1,5 @@
+{
+  "name": "Document to Q&A Converter",
+  "description": "An intelligent tool that transforms unstructured documents, including text and images, into standardized Question-Answer pairs for AI model training, fine-tuning, or RAG processes using Gemini's multimodal capabilities.",
+  "requestFramePermissions": []
+}
